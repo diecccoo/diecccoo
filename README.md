@@ -1,6 +1,6 @@
 <div align="center">
   
-# Hi there, I'm Diego Conti 👋
+# Hi there, I'm Diego👋
 
 **MSc Data Science @ UniTn | Bridging Social Sciences & AI | Computer Vision, Big Data & GenAI**
 

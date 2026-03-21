@@ -11,9 +11,6 @@
 </div>
 
 <br/>
-
-I am a Data Science Master's student with an unconventional academic background. Coming from a Bachelor's in International Studies, I combine a deep understanding of socio-political dynamics with advanced quantitative and analytical skills. 
-
 When I'm not working, you can find me running, cycling or enjoying the mountains.
 
 ### What I'm doing now
